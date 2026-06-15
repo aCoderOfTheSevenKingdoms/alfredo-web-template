@@ -1,0 +1,10 @@
+:root{
+    --main-bg-color: #121212;
+    --container-bg-color: #1E1E1E;
+
+    --container-border-radius: .5rem;
+
+    --primary-text-color: #e9e9e9;
+    --secondary-text-color: #999895;
+    --tertiary-text-color: #1A1A1A;
+}
